@@ -59,6 +59,3 @@ ai-agent-design-patterns/
 2. Run all cells. The notebook asks for your **OpenAI API key** and **LangSmith API key** with a hidden prompt, so keys are never saved in the notebook.
 3. Open your LangSmith project to see the trace of each run.
 
-<div align="center">
-<sub>Built as part of CMPE 258 (Deep Learning) · MS Software Engineering · San José State University · Spring 2025</sub>
-</div>
